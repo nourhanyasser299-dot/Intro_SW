@@ -993,11 +993,11 @@
                 GIU NEXUS
             </div>
             <div class="nav-links" role="list">
-                <a href="#" class="nav-link active" role="listitem" onclick="switchView('hero-view')">Home</a>
-                <a href="#" class="nav-link" role="listitem" onclick="switchView('job-board')">Jobs</a>
-                <a href="#" class="nav-link" role="listitem" onclick="switchView('seeker-dash')">Talent</a>
-                <a href="#" class="nav-link" role="listitem" onclick="switchView('recruiter-dash')">Recruiters</a>
-                <a href="#" class="nav-link" role="listitem" onclick="switchView('admin-dash')">Admin</a>
+                <a href="#home" class="nav-link active" role="listitem" onclick="switchView('hero-view'); return false;">Home</a>
+                <a href="#jobs" class="nav-link" role="listitem" onclick="switchView('job-board'); return false;">Jobs</a>
+                <a href="#talent" class="nav-link" role="listitem" onclick="switchView('seeker-dash'); return false;">Talent</a>
+                <a href="#recruiters" class="nav-link" role="listitem" onclick="switchView('recruiter-dash'); return false;">Recruiters</a>
+<a href="#admin" class="nav-link" role="listitem" onclick="switchView('admin-dash'); return false;">Admin</a>
             </div>
             <div style="display:flex;align-items:center;gap:var(--space-3);">
                 <button class="btn btn-primary" onclick="switchView('auth-view')">Sign In</button>
@@ -1236,9 +1236,9 @@
                 <div class="glass-card" style="margin-bottom:var(--space-8);">
                     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-6);flex-wrap:wrap;gap:var(--space-4);">
                         <h3 class="card-title">Hiring Pipeline</h3>
-                        <button class="btn btn-primary">
-                            <ph-plus weight="bold"></ph-plus> New Job
-                        </button>
+                    <button class="btn btn-primary" onclick="switchView('job-board')">
+    <ph-plus weight="bold"></ph-plus> New Job
+</button>
                     </div>
 
                     <div class="kanban-board" role="region" aria-label="Hiring pipeline kanban board">
@@ -1356,6 +1356,7 @@
                     </div>
                 </div>
             </div>
+            </section>
         <!-- AUTH VIEW -->
         <section id="auth-view" class="view-section" style="display:none;align-items:center;justify-content:center;">
             <div class="glass-card auth-split" style="width:100%;max-width:900px;padding:0;display:flex;overflow:hidden;min-height:580px;border-radius:20px;">
@@ -1490,12 +1491,7 @@
                 </div>
             </div>
         </div>
-    </div>id-layout grid-2" style="gap: 2rem;">
-                <div>
-                    <h2 class="section-title" style="font-size: 2rem;">UX Visionary</h2>
-                    <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
-                        <span class="badge badge-indigo">Design</span>
-                        <span class="badge badge-gold">$120k - $150k</span>
+
                     </div>
     <!-- JavaScript Implementation -->
     <script>
